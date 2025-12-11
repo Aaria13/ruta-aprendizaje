@@ -1,12 +1,52 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
         <meta charset="UTF-8" />
-        <title>Mi Proyecto</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ruta de aprendizaje</title>
+
+        <!--CSS principal-->
         <link rel="stylesheet" href="../css/style.css">
     </head>
+
     <body>
-        <h1>Hola Mundo!</h1>
-        <script src="../js/index.js"></script>
+        <header>
+            <h1>Ruta de Aprendizaje</h1>
+        </header>
+
+        <main>
+            <section id="intro">
+                <h2>Bienvenido</h2>
+                <p>Este proyecto sera nuestra base para avanzar día a día</p>
+            </section>
+
+            <section id="contenido">
+                <h2>Contenido dinámico</h2>
+                <p>Espacio para ser modificado por JavaScript</p>
+            </section>
+
+            <section id="donm-demo">
+                <h2>DOM Demo</h2>
+                <p id="mensaje">Este mensaje lo vamos a combiar con JavaScript.</p>
+
+                <button id="btn-cambiar">Cambiar mensaje</button>
+            </section>
+
+            <section id="dom-lista">
+                <h2>Agrega elementos dinámiacamente</h2>
+
+                <input id="text-item" type="text" placeholder="Escribe algo" />
+                <button id="btn-agregar">Agregar</button>
+
+                <ul id="lista"></ul>
+            </section>
+
+            <footer>
+                <p>Proyecto creado por Aaria - Día 3</p>
+            </footer>
+
+            <!--JS principal-->
+            <script src="../js/index.js"></script>
+        </main>
     </body>
 </html>
